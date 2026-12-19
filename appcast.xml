@@ -4,21 +4,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Pastel</title>
         <item>
-            <title>20261119</title>
-            <pubDate>Sat, 21 Nov 2026 18:37:56 +0800</pubDate>
-            <link>https://github.com/VincentGan260/Pastel-macOS15/releases/tag/macOS15-20261119</link>
-            <sparkle:version>2026111901</sparkle:version>
-            <sparkle:shortVersionString>20261119</sparkle:shortVersionString>
+            <title>20261202</title>
+            <pubDate>Sat, 19 Dec 2026 16:05:30 +0800</pubDate>
+            <link>https://github.com/VincentGan260/Pastel-macOS15/releases/tag/macOS15-20261202</link>
+            <sparkle:version>2026120201</sparkle:version>
+            <sparkle:shortVersionString>20261202</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[# 20261119
+            <description sparkle:format="plain-text"><![CDATA[# 20261202
 
-- 支持并发下载与暂停恢复，修复部分账户登录和获取 App 失败的问题。
+- 可设置同时下载数量，改进排队和暂停、继续的显示。
+- 下载文件以 App 名称和版本号命名。
+- 改善跨区搜索及 App 名称的语言显示。
 ]]></description>
-            <enclosure url="https://github.com/VincentGan260/Pastel-macOS15/releases/download/macOS15-20261119/Pastel-20261119-build-2026111901.dmg" length="73318995" type="application/octet-stream" sparkle:edSignature="7k1pENXzjmaKXTPU6can3chzymFxmQ3WclxzNOqDrD0PyG1KKJ+X2AWBW1kjakMe0+uVw7phM6T9Lfgr2Y3pCA=="></enclosure>
+            <enclosure url="https://github.com/VincentGan260/Pastel-macOS15/releases/download/macOS15-20261202/Pastel-20261202-build-2026120201.dmg" length="72526361" type="application/octet-stream" sparkle:edSignature="M8/3fj1tnCmZdzGGKuU+9rc4gy7lhaw3e6B6c0ZuJ3zDMO+BRbb7HjW9BxISl/BgBBnf9DeSWYgQIBPvADXtCA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Cfa6znk9j2gSzCFVk2MluR2BZMKrXYXkpK/3Aedd0nhhl6rJDcJdzky5FqKikiD6uuXiuFmhSchlFwlu2pPyBg==
-length: 1463
+edSignature: Ati7p0b0pUAYsHFCCswmkVIGthRggw3Tlx20ZELDyUTCFmakB89criVVZkWsGx/hErID0c3rG24tC1R4BE+MBA==
+length: 1546
 -->

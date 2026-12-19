@@ -9,7 +9,7 @@
   <p>在 Mac 上搜索 iOS、iPadOS 或 visionOS App，浏览版本记录，并从 Apple 获取所选版本。</p>
   <br>
   <p>
-    <img src="https://img.shields.io/badge/version-20261119-0A84FF?style=flat-square" alt="Version 20261119">
+    <img src="https://img.shields.io/badge/version-20261202-0A84FF?style=flat-square" alt="Version 20261202">
     <img src="https://img.shields.io/badge/macOS-15%2B-111111?style=flat-square&logo=apple" alt="macOS 15 or later">
     <img src="https://img.shields.io/badge/Apple%20Silicon-required-111111?style=flat-square&logo=apple" alt="Apple Silicon required">
     <img src="https://img.shields.io/badge/license-Apache--2.0-6B7280?style=flat-square" alt="Apache 2.0 License">
@@ -17,7 +17,7 @@
   <p>
     <a href="https://github.com/VincentGan260/Pastel-macOS15/releases/latest"><strong>下载 Pastel</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="release-notes/20261119/release-notes.md">查看新功能</a>
+    <a href="release-notes/20261202/release-notes.md">查看新功能</a>
   </p>
   <p><sub>需要 macOS 15 或更高版本，以及搭载 Apple 芯片的 Mac。</sub></p>
   <br>
@@ -86,13 +86,13 @@ Apple 账户密码与会话数据使用 AES-GCM 加密保存，主密钥由 macO
 
 <br>
 
-## Pastel 20261119
+## Pastel 20261202
 
 此更新修复首次下载尚未获取的免费 App 时反复提示重新登录的问题，改进免费许可获取与令牌过期后的自动重试。
 
-[阅读完整更新日志](release-notes/20261119/release-notes.md)
+[阅读完整更新日志](release-notes/20261202/release-notes.md)
 
-本 fork 已同步上游 `3d0182f`（20261119），保留 macOS 15 适配。自 20261102.1 起，软件内自动更新仅使用本仓库 GitHub Releases，并校验下游独立签名。20261102 及更早版本需先手动安装一次新版，此后可在“设置 → 关于”中检查更新及管理自动更新选项。上方截图来自上游，界面样式与本 fork 可能不同。
+本 fork 已同步上游 `2ebc618`（20261202），保留 macOS 15 适配。自 20261102.1 起，软件内自动更新仅使用本仓库 GitHub Releases，并校验下游独立签名。20261102 及更早版本需先手动安装一次新版，此后可在“设置 → 关于”中检查更新及管理自动更新选项。上方截图来自上游，界面样式与本 fork 可能不同。
 
 <br>
 
